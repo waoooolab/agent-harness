@@ -1,0 +1,13 @@
+pyproject.toml
+src/agent_harness/__init__.py
+src/agent_harness/collector.py
+src/agent_harness/instance.py
+src/agent_harness/interfaces.py
+src/agent_harness/workspace.py
+src/waoooolab_agent_harness.egg-info/PKG-INFO
+src/waoooolab_agent_harness.egg-info/SOURCES.txt
+src/waoooolab_agent_harness.egg-info/dependency_links.txt
+src/waoooolab_agent_harness.egg-info/requires.txt
+src/waoooolab_agent_harness.egg-info/top_level.txt
+tests/test_governance_local_adapter.py
+tests/test_harness_mvp.py
