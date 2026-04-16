@@ -3,17 +3,14 @@ from __future__ import annotations
 import logging
 import shutil
 import time
-from enum import Enum
 from pathlib import Path
 from typing import Any
 
+from .contracts_py_runtime import ensure_contracts_py_importable
 
-class WorkspaceState(str, Enum):
-    CREATED = "CREATED"
-    MOUNTED = "MOUNTED"
-    ACTIVE = "ACTIVE"
-    SNAPSHOT = "SNAPSHOT"
-    DESTROYED = "DESTROYED"
+ensure_contracts_py_importable()
+
+from openwaoooo_contracts.workspace_state import WorkspaceState
 
 
 class WorkspaceManager:
