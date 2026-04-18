@@ -1,0 +1,25 @@
+schema_version: governance_doc_index.v1
+index_id: agent-harness.governance-doc-index.v1
+generated_at: "2026-04-18T12:00:00Z"
+documents:
+  - doc_id: agent-harness.AGENTS.md
+    path: AGENTS.md
+    doc_type: agent-runtime-description
+    status: active
+    schema_version: agents_md.v1
+    title: "agent-harness AGENTS.md"
+    owner: docs-governance
+    description: "Agent harness service description and ACP provider playbooks."
+    governance_references:
+      - governance/baselines/approval-policy.yaml
+      - governance/baselines/contract-authority-slot-binding.yaml
+  - doc_id: agent-harness.scripts.guards.readme
+    path: scripts/guards/README.md
+    doc_type: guard-entrypoint-docs
+    status: active
+    schema_version: guard_readme.v1
+    title: "agent-harness guard entrypoints"
+    owner: docs-governance
+    description: "Local guard entrypoints used by agent-harness CI jobs."
+    governance_references:
+      - governance/baselines/approval-policy.yaml

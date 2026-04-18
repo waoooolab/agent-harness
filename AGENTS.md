@@ -1,3 +1,6 @@
+Status: active
+Owner: docs-governance
+
 # agent-harness AGENTS.md
 
 ## Service Description
