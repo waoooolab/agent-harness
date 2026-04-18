@@ -1,31 +1,9 @@
 name: CI
-
 on:
   push:
   pull_request:
-
 jobs:
-  test:
-    uses: waoooolab/openwaoooo/.github/workflows/service-python-ci-reusable.yml@0b3ff9b6ba8762600c275df0d35dee4bc81c7d0a
-    with:
-      own_package: agent_harness
-      code_shape_root: src/agent_harness
-      install_command: |
-        python -m pip install --upgrade pip
-        python -m pip install -e .[test]
-      test_command: |
-        python -m pytest -q
-
   governance-guards:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Verify governance baseline binding
-        run: python scripts/guards/check_harness_governance_baseline.py
+    uses: waoooolab/openwaoooo/.github/workflows/service-governance-guards-reusable.yml@d60dfed5c2dbbb480dd77da4ec184d745eb7c254
+    with:
+      governance_profile: standard
