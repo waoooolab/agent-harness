@@ -1,3 +1,6 @@
+Status: active
+Owner: docs-governance
+
 # agent-harness guard entrypoints
 
 This directory stores local guard entrypoints used by `agent-harness` CI jobs.
